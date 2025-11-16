@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DishMash - Recipe Combiner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍽️ DishMash</h1>
+            <p class="subtitle">Combine two recipes into one unique dish</p>
+        </header>
+
+        <main>
+            <form id="dishForm">
+                <div class="input-group">
+                    <label for="dish1">First Dish:</label>
+                    <input 
+                        type="text" 
+                        id="dish1" 
+                        name="dish1" 
+                        placeholder="e.g., Spaghetti Carbonara"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="dish2">Second Dish:</label>
+                    <input 
+                        type="text" 
+                        id="dish2" 
+                        name="dish2" 
+                        placeholder="e.g., Caesar Salad"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="btn-submit">Combine Dishes</button>
+            </form>
+
+            <div id="result" class="result hidden">
+                <h2>Combined Recipe: <span id="combinedName"></span></h2>
+                
+                <div class="section">
+                    <h3>Ingredients</h3>
+                    <ul id="ingredientsList"></ul>
+                </div>
+
+                <div class="section">
+                    <h3>Steps</h3>
+                    <ol id="stepsList"></ol>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
